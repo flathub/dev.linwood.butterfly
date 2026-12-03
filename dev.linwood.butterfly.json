@@ -57,8 +57,8 @@
                 },
                 {
                     "type": "archive",
-                    "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4-rc.0/linwood-butterfly-linux-x86_64.tar.gz",
-                    "sha256": "6611a11986546d043a71e02c8d9de0129508942ae3078afc428389d46d98de94",
+                    "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4-rc.1/linwood-butterfly-linux-x86_64.tar.gz",
+                    "sha256": "b16072cfc72b4f6c7d7d963e198f15818d43fe6fee0a47fd71f1817a8f3d3f90",
                     "strip-components": 0,
                     "dest": "FlutterApp",
                     "only-arches": ["x86_64"],
@@ -71,8 +71,8 @@
                 },
                 {
                     "type": "archive",
-                    "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4-rc.0/linwood-butterfly-linux-arm64.tar.gz",
-                    "sha256": "732c3ff1519d87736078f9d2b9d08fb1595cac33e7dc28e6d87d503552f5b445",
+                    "url": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4-rc.1/linwood-butterfly-linux-arm64.tar.gz",
+                    "sha256": "acf9c934683729a300cda0b5ed656bdc006405efb9860d2b4708c93039a10fdf",
                     "strip-components": 0,
                     "dest": "FlutterApp",
                     "only-arches": ["aarch64"],
